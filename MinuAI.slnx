@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MinuAI.Agent/MinuAI.Agent.csproj" />
+    <Project Path="src/MinuAI.Computer/MinuAI.Computer.csproj" />
+    <Project Path="src/MinuAI.Core/MinuAI.Core.csproj" />
+    <Project Path="src/MinuAI.Desktop/MinuAI.Desktop.csproj" />
+    <Project Path="src/MinuAI.Tools/MinuAI.Tools.csproj" />
+    <Project Path="src/MinuAI.Ui/MinuAI.Ui.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MinuAI.Tests/MinuAI.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="src/MinuAI.LicenseTool/MinuAI.LicenseTool.csproj" />
+    <Project Path="src/MinuAI.LicenseServer/MinuAI.LicenseServer.csproj" />
+    <Project Path="src/MinuAI.Setup/MinuAI.Setup.csproj" />
+    <Project Path="src/MinuAI.Uninstall/MinuAI.Uninstall.csproj" />
+  </Folder>
+</Solution>

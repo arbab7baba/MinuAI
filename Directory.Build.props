@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <Product>MinuAI Pro</Product>
+    <AssemblyTitle>MinuAI Pro</AssemblyTitle>
+    <Company>MinuAI</Company>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <EnableSourceLink>false</EnableSourceLink>
+    <SuppressImplicitGitSourceLink>true</SuppressImplicitGitSourceLink>
+    <PublishRepositoryUrl>false</PublishRepositoryUrl>
+    <!-- WebView2 ships a WPF assembly next to the WinForms one; the WinForms app never loads it. -->
+    <MSBuildWarningsAsMessages>$(MSBuildWarningsAsMessages);MSB3277</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+</Project>

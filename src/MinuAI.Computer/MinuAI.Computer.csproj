@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>MinuAI.Computer</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MinuAI.Agent\MinuAI.Agent.csproj" />
+    <ProjectReference Include="..\MinuAI.Core\MinuAI.Core.csproj" />
+  </ItemGroup>
+
+</Project>

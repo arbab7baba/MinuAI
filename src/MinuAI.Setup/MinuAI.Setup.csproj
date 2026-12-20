@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>MinuAI.Setup</RootNamespace>
+    <AssemblyName>MinuAI-Setup</AssemblyName>
+    <ApplicationIcon>..\MinuAI.Desktop\Assets\MinuAI.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\payload.zip" LogicalName="payload.zip" />
+    <EmbeddedResource Include="Resources\uninstall.exe" LogicalName="uninstall.exe"
+                      Condition="Exists('Resources\uninstall.exe')" />
+  </ItemGroup>
+
+</Project>
