@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>MinuAI.Tools</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MinuAI.Agent\MinuAI.Agent.csproj" />
+    <ProjectReference Include="..\MinuAI.Computer\MinuAI.Computer.csproj" />
+    <ProjectReference Include="..\MinuAI.Core\MinuAI.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Speech" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Pdf\Fonts\Vazirmatn-Variable.ttf"
+                      LogicalName="MinuAI.Tools.Pdf.Fonts.Vazirmatn-Variable.ttf" />
+  </ItemGroup>
+
+</Project>

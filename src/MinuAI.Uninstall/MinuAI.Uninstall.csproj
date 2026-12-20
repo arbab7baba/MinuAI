@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>MinuAI.Uninstall</RootNamespace>
+    <AssemblyName>MinuAI-Uninstall</AssemblyName>
+    <ApplicationIcon>..\MinuAI.Desktop\Assets\MinuAI.ico</ApplicationIcon>
+    <PublishTrimmed>true</PublishTrimmed>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <UseWindowsForms>false</UseWindowsForms>
+  </PropertyGroup>
+
+</Project>

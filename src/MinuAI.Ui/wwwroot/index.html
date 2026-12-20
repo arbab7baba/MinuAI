@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>مینو ای‌آی پرو</title>
+  <link rel="icon" href="/assets/MinuAI.ico">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="boot" class="boot">
+    <img src="/assets/MinuAI-symbol.png" alt="" width="64" height="64">
+    <p data-i18n="boot">در حال آماده‌سازی مینو ای‌آی پرو…</p>
+  </div>
+
+  <main id="auth" class="auth" hidden>
+    <section class="auth-hero">
+      <img src="/assets/MinuAI-fa.png" class="auth-logo" data-logo alt="MinuAI Pro">
+      <h1 data-i18n="heroTitle">یک برنامه برای همه‌ی مدل‌ها، همه‌ی ابزارها و همه‌ی کارها</h1>
+      <p data-i18n="heroText">درگاه محلی، گفتگو و وظیفه — همه روی همین کامپیوتر.</p>
+    </section>
+    <section class="auth-card">
+      <h2 data-i18n="signIn">ورود به مینو پرو</h2>
+      <form id="authForm" autocomplete="on">
+        <label for="password" data-i18n="password">رمز عبور</label>
+        <input id="password" type="password" minlength="8" maxlength="256" required
+               autocomplete="current-password" spellcheck="false" dir="ltr">
+        <label class="check">
+          <input type="checkbox" id="remember">
+          <span data-i18n="remember">مرا به خاطر بسپار</span>
+        </label>
+        <p class="hint" id="authHint"></p>
+        <button class="btn primary wide" type="submit" data-i18n="signIn">ورود</button>
+        <p class="error" id="authError" role="alert"></p>
+      </form>
+      <div class="auth-foot">
+        <button class="btn ghost small" id="authTheme" type="button" data-i18n="theme">ظاهر</button>
+        <button class="btn ghost small" id="authLang" type="button">English</button>
+      </div>
+    </section>
+  </main>
+
+  <main id="license" class="auth" hidden>
+    <section class="auth-hero">
+      <img src="/assets/MinuAI-fa.png" class="auth-logo" data-logo alt="MinuAI Pro">
+      <h1 data-i18n="licenseTitle">فعال‌سازی نسخه تجاری</h1>
+      <p data-i18n="licenseText">برای استفاده از نسخه تجاری، کلید لایسنس را وارد کنید.</p>
+    </section>
+    <section class="auth-card">
+      <h2 data-i18n="licenseHeading">لایسنس</h2>
+      <div class="field">
+        <label for="licenseMachine" data-i18n="machineId">شناسه دستگاه</label>
+        <div class="row">
+          <input id="licenseMachine" dir="ltr" readonly>
+          <button class="btn ghost small" id="licenseCopy" type="button" data-i18n="copy">کپی</button>
+        </div>
+      </div>
+      <form id="licenseForm">
+        <div class="tabs" id="licenseMode">
+          <button class="tab-btn active" data-license-mode="online" type="button"
+                  data-i18n="licenseOnline">فعال‌سازی آنلاین</button>
+          <button class="tab-btn" data-license-mode="offline" type="button"
+                  data-i18n="licenseOffline">کلید آفلاین</button>
+        </div>
+        <div class="field" id="licenseOnline">
+          <label for="licenseServer" data-i18n="licenseServer">آدرس سرور لایسنس</label>
+          <input id="licenseServer" dir="ltr" placeholder="http://127.0.0.1:20280"
+                 spellcheck="false" autocomplete="off">
+          <label for="licenseKeyOnline" data-i18n="licenseKeyOnline">کلید لایسنس</label>
+          <input id="licenseKeyOnline" dir="ltr" placeholder="MINU-XXXX-XXXX-XXXX-XXXX"
+                 spellcheck="false" autocomplete="off">
+        </div>
+        <div class="field" id="licenseKeyWrap" hidden>
+          <label for="licenseKey" data-i18n="licenseKey">کلید امضاشده (آفلاین)</label>
+          <textarea id="licenseKey" rows="4" dir="ltr" spellcheck="false"
+                    placeholder="MINUAI1.…"></textarea>
+        </div>
+        <label class="check" for="licenseEula"><input type="checkbox" id="licenseEula">
+          <span data-i18n="licenseEula">شرایط استفاده را می‌پذیرم.</span></label>
+        <button class="btn primary wide" id="licenseActivate" type="submit"
+                data-i18n="activate">فعال‌سازی</button>
+        <p class="error" id="licenseError" role="alert"></p>
+      </form>
+      <div class="auth-foot">
+        <button class="btn ghost small" id="licenseTheme" type="button" data-i18n="theme">ظاهر</button>
+        <button class="btn ghost small" id="licenseLang" type="button">English</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="app" class="app" hidden>
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="/assets/MinuAI-symbol.png" alt="MinuAI Pro">
+        <div>
+          <strong dir="ltr">MinuAI Pro</strong>
+          <small id="ver" dir="ltr"></small>
+        </div>
+      </div>
+      <button class="btn primary wide" id="chatNew" type="button" data-i18n="newChat">گفتگوی جدید</button>
+      <div class="side-nav">
+        <button class="nav-btn" id="navChat" data-nav="chat" type="button">
+          <span class="dot"></span><span data-i18n="chat">گفتگو</span>
+        </button>
+        <button class="nav-btn" id="navCowork" data-nav="cowork" type="button">
+          <span class="dot"></span><span data-i18n="cowork">وظیفه</span>
+        </button>
+        <button class="nav-btn" id="navComputer" data-nav="computer" type="button">
+          <span class="dot"></span><span data-i18n="computer">کنترل کامپیوتر</span>
+        </button>
+        <button class="nav-btn" id="navTools" data-nav="tools" type="button">
+          <span class="dot"></span><span data-i18n="tools">ابزارها</span>
+        </button>
+        <button class="nav-btn" id="navSearch" data-nav="search" type="button">
+          <span class="dot"></span><span data-i18n="search">جستجو</span>
+        </button>
+      </div>
+      <div class="side-chats" id="chatList"></div>
+      <div class="side-foot">
+        <span class="pill" id="portPill" dir="ltr"></span>
+        <button class="nav-btn" id="openSettings" type="button">
+          <span class="dot"></span><span data-i18n="settings">تنظیمات</span>
+        </button>
+        <div class="row">
+          <button class="icon-btn" id="themeBtn" type="button" data-i18n-title="theme">◐</button>
+          <button class="icon-btn" id="langBtn" type="button">EN</button>
+        </div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow" data-i18n="tagline">همه‌ی مدل‌ها، همه‌ی ابزارها، همه‌ی کارها</div>
+          <h1 id="pageTitle"></h1>
+        </div>
+        <div class="row">
+          <span class="status" id="gwStatus"></span>
+          <button class="btn ghost" id="refreshBtn" type="button" data-i18n="refresh">تازه‌سازی</button>
+        </div>
+      </header>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button class="icon-btn" id="modalClose" type="button" aria-label="close">×</button>
+      </header>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden role="status"></div>
+
+  <script src="/i18n.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

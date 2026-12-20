@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>MinuAI.Desktop</RootNamespace>
+    <AssemblyName>MinuAI</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>Assets\MinuAI.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Commercial)' == 'true'">
+    <DefineConstants>$(DefineConstants);MINUAI_COMMERCIAL</DefineConstants>
+    <InformationalVersion>$(Version)+commercial</InformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3351.48" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\MinuAI.ico" LogicalName="MinuAI.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MinuAI.Agent\MinuAI.Agent.csproj" />
+    <ProjectReference Include="..\MinuAI.Computer\MinuAI.Computer.csproj" />
+    <ProjectReference Include="..\MinuAI.Core\MinuAI.Core.csproj" />
+    <ProjectReference Include="..\MinuAI.Tools\MinuAI.Tools.csproj" />
+    <ProjectReference Include="..\MinuAI.Ui\MinuAI.Ui.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,45 @@
+# خروجی‌های بیلد و ابزارهای دات‌نت
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+dist-single/
+dist-commercial/
+dist-uninstaller/
+dist-license-server/
+*.user
+*.suo
+*.cache
+*.pdb
+*.nupkg
+*.snupkg
+
+# فایل‌های اجرایی و آرشیوهای محلی
+*.exe
+*.dll
+*.zip
+tools/xray.exe
+tools/hysteria.exe
+
+# کلیدها، گواهی‌های امضا و رازهای محلی (هرگز منتشر نشوند)
+tools/license-keys/
+tools/signing/
+*.pem
+*.pfx
+*.cer
+*.key
+license.key
+admin-token.txt
+state.json
+chat.db*
+*.log
+
+# پوشه‌های موقت و قدیمی محلی
+.probe/
+.smoke/
+_legacy-minurouter-copy/
+Microsoft/
+tree.txt
+.vs/
+.vscode/
+.idea/
