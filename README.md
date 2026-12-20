@@ -63,3 +63,6 @@ MinuAI.exe --reset-password
 
 ## Security
 See [`SECURITY.md`](SECURITY.md) for security practices and vulnerability reporting.
+
+## License
+Released under the [MIT License](LICENSE).
