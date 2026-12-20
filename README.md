@@ -1,13 +1,34 @@
-# MinuAI Pro
+<p align="center">
+  <img src="MinuAI-Logo/MinuAI-social-preview.png" alt="MinuAI Pro Banner" width="640">
+</p>
 
-**Native 64-bit Windows desktop AI assistant (`.NET 10` + `WebView2` + local `Kestrel` on `127.0.0.1`) with a bilingual UI (`English LTR` / `Persian RTL`) and multi-account Google/Gmail OAuth 2.0 sign-in.**
+<h1 align="center">MinuAI Pro</h1>
 
-**[Latest Release (`v1.0.0-free`)](https://github.com/arbab7baba/MinuAI-Pro/releases/tag/v1.0.0-free)** | **[Persian Guide (`README-fa.txt`)](README-fa.txt)** | **[Security Policy (`SECURITY.md`)](SECURITY.md)**
+<p align="center">
+  <strong>Native 64-bit Windows desktop AI assistant (<code>.NET 10</code> + <code>WebView2</code> + local <code>Kestrel</code> on <code>127.0.0.1</code>)</strong><br>
+  Fully bilingual (<code>English LTR</code> / <code>Persian RTL</code>) with multi-account Google/Gmail OAuth 2.0 sign-in — <strong>Free Edition, no activation required.</strong>
+</p>
 
-This repository currently ships the **Free (Community) Edition** — **no license key or activation is required**.
+<p align="center">
+  <a href="https://github.com/arbab7baba/MinuAI-Pro/releases/tag/v1.0.0-free"><strong>Download Free Edition (<code>v1.0.0-free</code>)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="README-fa.txt">راهنمای فارسی (<code>README-fa.txt</code>)</a>
+  &nbsp;·&nbsp;
+  <a href="SECURITY.md">Security Policy</a>
+  &nbsp;·&nbsp;
+  <a href="LICENSE">MIT License</a>
+</p>
+
+This repository ships the **Free (Community) Edition** — **no license key or activation is required**.
+
+- **Platform:** Windows 10/11 (x64)
+- **Runtime:** `.NET 10` + `WebView2` + local `Kestrel` (`127.0.0.1`)
+- **Tests:** **136 / 136 passing** (`MinuAI.Tests`)
+- **License:** [MIT](LICENSE)
 
 ## Highlights
 - **Multi-Account Google / Gmail Sign-In**: Real `OAuth 2.0 (Authorization Code + PKCE S256)` with `prompt=select_account`, supporting multiple connected accounts, instant switching, and account removal. Tokens and optional client secrets are encrypted locally on disk with **Windows DPAPI** (`google-accounts.json`).
+- **Native Performance (No Electron)**: Built with `.NET 10`, `WebView2`, and a local `Kestrel` server bound to `127.0.0.1`.
 - **Local Security & Privacy**: DPAPI-encrypted connector headers (`ConnectorStore`), local CSRF guard (`X-MinuAI: 1`), and `SecretScrubber` redacting PEM private keys, Bearer tokens, JWTs, and common API keys before outbound remote model calls.
 - **Built-in Git & Cowork Tools**: Local `diff`, branch listing/checkout, `commit`, and file restore directly from the app.
 - **Documents & Browser Control**: Generation/handling for `docx`, `xlsx`, `pptx`, and `pdf`, plus **Chromium CDP** automation (`new_tab`, `activate_tab`, `close_tab`, screenshots, and page load wait).
