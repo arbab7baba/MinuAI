@@ -14,18 +14,18 @@ window.MR = (() => {
   };
 
   const strings = {
-    boot: ['در حال آماده‌سازی مینو ای‌آی پرو…', 'Starting MinuAI Pro…'],
+    boot: ['در حال آماده‌سازی مینو ای‌آی…', 'Starting MinuAI…'],
     heroTitle: ['یک برنامه برای همه‌ی مدل‌ها، همه‌ی ابزارها و همه‌ی کارها',
       'One app for every model, every tool, every task'],
     heroText: ['درگاه محلی، گفتگو و وظیفه — همه روی همین کامپیوتر.',
       'A local gateway, chat and Cowork — all on this computer.'],
-    signIn: ['ورود به مینو پرو', 'Sign in to MinuAI Pro'],
+    signIn: ['ورود به مینو ای‌آی', 'Sign in to MinuAI'],
     password: ['رمز عبور', 'Password'],
     remember: ['مرا به خاطر بسپار', 'Remember me'],
     theme: ['ظاهر', 'Theme'],
     eyebrow: ['مرکز مدیریت', 'Control center'],
     tagline: ['همه‌ی مدل‌ها، همه‌ی ابزارها، همه‌ی کارها', 'Every model, every tool, every task'],
-    welcomeTitle: ['سلام، من مینو پرو هستم', "Hi, I'm Minu Pro"],
+    welcomeTitle: ['سلام، من مینو هستم', "Hi, I'm Minu"],
     welcomeText: ['یک مدل انتخاب کنید و هر چه می‌خواهید بپرسید. گفتگوها فقط روی همین کامپیوتر می‌مانند.',
       'Pick a model and ask anything. Conversations stay on this computer.'],
     chats: ['گفتگوها', 'Chats'],
@@ -471,8 +471,8 @@ window.MR = (() => {
     arguments: ['آرگومان‌ها', 'Arguments'],
     workingDirectory: ['پوشهٔ کار', 'Working directory'],
     noTabs: ['تبی پیدا نشد. مرورگر را با پورت اشکال‌زدایی اجرا کنید.', 'No tab. Launch the browser with the debugging port.'],
-    browserHint: ['مینو ای‌آی پرو مرورگر خودش را ندارد؛ مرورگر Chromium نصب‌شده‌ی شما را از طریق CDP کنترل می‌کند.',
-      'MinuAI Pro has no browser engine; it drives your installed Chromium browser over CDP.'],
+    browserHint: ['مینو ای‌آی مرورگر خودش را ندارد؛ مرورگر Chromium نصب‌شده‌ی شما را از طریق CDP کنترل می‌کند.',
+      'MinuAI has no browser engine; it drives your installed Chromium browser over CDP.'],
     launchChrome: ['اجرای مرورگر', 'Launch browser'],
     browserKind: ['مرورگر', 'Browser'],
     browserAuto: ['خودکار (اولین مرورگر نصب‌شده)', 'Automatic (first installed)'],
@@ -521,7 +521,7 @@ window.MR = (() => {
   function apply() {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
-    document.title = lang === 'en' ? 'MinuAI Pro' : 'مینو ای‌آی پرو';
+    document.title = lang === 'en' ? 'MinuAI' : 'مینو ای‌آی';
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const entry = strings[el.dataset.i18n];
       if (entry) el.textContent = lang === 'en' ? entry[1] : entry[0];

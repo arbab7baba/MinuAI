@@ -16,7 +16,7 @@ public sealed class MainForm : Form
     {
         _url = url;
         _hideOnClose = hideOnClose;
-        Text = "MinuAI Pro";
+        Text = "MinuAI";
         Width = 1180;
         Height = 800;
         MinimumSize = new Size(900, 620);
@@ -43,9 +43,9 @@ public sealed class MainForm : Form
         catch (Exception ex)
         {
             MessageBox.Show(
-                "The embedded browser could not start, so MinuAI Pro will open in your default browser.\n\n" +
+                "The embedded browser could not start, so MinuAI will open in your default browser.\n\n" +
                 ex.Message,
-                "MinuAI Pro", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                "MinuAI", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             Program.OpenDashboard(_url);
             Close();
         }

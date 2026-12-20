@@ -155,7 +155,7 @@ public sealed partial class AdminApi
         var (providers, models) = Counts();
         return Results.Json(new
         {
-            name = "MinuAI Pro",
+            name = "MinuAI",
             version = _rt.Version,
             status = "ok",
             port = _rt.ActualPort,

@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
-    <Product>MinuAI Pro</Product>
-    <AssemblyTitle>MinuAI Pro</AssemblyTitle>
+    <Product>MinuAI</Product>
+    <AssemblyTitle>MinuAI</AssemblyTitle>
     <Company>MinuAI</Company>
     <Version>1.0.0</Version>
     <LangVersion>latest</LangVersion>

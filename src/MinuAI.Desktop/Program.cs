@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using MinuAI.Core;
@@ -36,8 +36,8 @@ internal static class Program
         if (!created)
         {
             MessageBox.Show(
-                "MinuAI Pro is already running. Open its dashboard in the browser.",
-                "MinuAI Pro", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                "MinuAI is already running. Open its dashboard in the browser.",
+                "MinuAI", MessageBoxButtons.OK, MessageBoxIcon.Information);
             return;
         }
 
@@ -52,8 +52,8 @@ internal static class Program
         }
         catch (Exception ex)
         {
-            MessageBox.Show("MinuAI Pro could not load its settings:\n" + ex.Message,
-                "MinuAI Pro", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show("MinuAI could not load its settings:\n" + ex.Message,
+                "MinuAI", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return;
         }
 
@@ -67,8 +67,8 @@ internal static class Program
         var port = runtime.StartGatewayAsync(api.Map).GetAwaiter().GetResult();
         if (port == 0)
         {
-            MessageBox.Show("MinuAI Pro could not start its local server on ports 20130-20141.",
-                "MinuAI Pro", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show("MinuAI could not start its local server on ports 20130-20141.",
+                "MinuAI", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return;
         }
 
@@ -90,7 +90,7 @@ internal static class Program
         using var tray = new NotifyIcon
         {
             Icon = AppIcon.Load(),
-            Text = "MinuAI Pro — " + url,
+            Text = "MinuAI — " + url,
             Visible = true,
             ContextMenuStrip = BuildMenu(url, form, windows)
         };
@@ -105,7 +105,7 @@ internal static class Program
     private static ContextMenuStrip BuildMenu(string url, Form form, List<MainForm> windows)
     {
         var menu = new ContextMenuStrip();
-        menu.Items.Add("Open MinuAI Pro", null, (_, _) => ShowWindow(form));
+        menu.Items.Add("Open MinuAI", null, (_, _) => ShowWindow(form));
         menu.Items.Add("New window", null, (_, _) =>
         {
             var extra = new MainForm(url, hideOnClose: false);
@@ -115,7 +115,7 @@ internal static class Program
         });
         menu.Items.Add("Open in browser", null, (_, _) => OpenDashboard(url));
         menu.Items.Add(new ToolStripSeparator());
-        menu.Items.Add("Quit MinuAI Pro", null, (_, _) => Application.Exit());
+        menu.Items.Add("Quit MinuAI", null, (_, _) => Application.Exit());
         return menu;
     }
 
@@ -136,7 +136,7 @@ internal static class Program
         catch
         {
             MessageBox.Show("Open this address in your browser:\n" + url,
-                "MinuAI Pro", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                "MinuAI", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 
@@ -149,14 +149,14 @@ internal static class Program
             state.Password = null;
             store.Save(state);
             MessageBox.Show(
-                "The dashboard password was cleared. Start MinuAI Pro and set a new one.\n" +
+                "The dashboard password was cleared. Start MinuAI and set a new one.\n" +
                 "Providers, models and API keys were kept.",
-                "MinuAI Pro", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                "MinuAI", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
         catch (Exception ex)
         {
             MessageBox.Show("Could not reset the password:\n" + ex.Message,
-                "MinuAI Pro", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                "MinuAI", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
     }
 }

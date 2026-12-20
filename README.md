@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="MinuAI-Logo/MinuAI-social-preview.png" alt="MinuAI Pro Banner" width="640">
+  <img src="MinuAI-Logo/MinuAI-social-preview.png" alt="MinuAI Banner" width="640">
 </p>
 
-<h1 align="center">MinuAI Pro</h1>
+<h1 align="center">MinuAI</h1>
 
 <p align="center">
   <strong>Native 64-bit Windows desktop AI assistant (<code>.NET 10</code> + <code>WebView2</code> + local <code>Kestrel</code> on <code>127.0.0.1</code>)</strong><br>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/arbab7baba/MinuAI-Pro/releases/tag/v1.0.0-free"><strong>Download Free Edition (<code>v1.0.0-free</code>)</strong></a>
+  <a href="https://github.com/arbab7baba/MinuAI/releases/tag/v1.0.0-free"><strong>Download Free Edition (<code>v1.0.0-free</code>)</strong></a>
   &nbsp;·&nbsp;
   <a href="README-fa.txt">راهنمای فارسی (<code>README-fa.txt</code>)</a>
   &nbsp;·&nbsp;
@@ -29,8 +29,8 @@ This repository ships the **Free (Community) Edition** — **no license key or a
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/chat-en.png" alt="MinuAI Pro Chat (English)" width="49%">
-  <img src="docs/screenshots/chat-fa.png" alt="MinuAI Pro Chat (Persian RTL)" width="49%">
+  <img src="docs/screenshots/chat-en.png" alt="MinuAI Chat (English)" width="49%">
+  <img src="docs/screenshots/chat-fa.png" alt="MinuAI Chat (Persian RTL)" width="49%">
 </p>
 <p align="center">
   <img src="docs/screenshots/google-accounts.png" alt="Multi-Account Google OAuth Settings" width="49%">

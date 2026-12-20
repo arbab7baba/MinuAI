@@ -1,8 +1,8 @@
-# MinuAI Pro — نسخه رایگان `v1.0.0-free`
+# MinuAI — نسخه رایگان `v1.0.0-free`
 
 ## فارسی
 
-**MinuAI Pro** یک دستیار دسکتاپ بومی برای ویندوز ۶۴ بیتی است که روی `.NET 10`، `WebView2` و سرویس محلی `Kestrel` (`127.0.0.1`) اجرا می‌شود و رابط کاربری کاملاً دوزبانه (**فارسی راست‌به‌چپ / انگلیسی چپ‌به‌راست**) دارد.
+**MinuAI** یک دستیار دسکتاپ بومی برای ویندوز ۶۴ بیتی است که روی `.NET 10`، `WebView2` و سرویس محلی `Kestrel` (`127.0.0.1`) اجرا می‌شود و رابط کاربری کاملاً دوزبانه (**فارسی راست‌به‌چپ / انگلیسی چپ‌به‌راست**) دارد.
 
 این انتشار، **نسخه‌ی رایگان (Community)** است و برای اجرا به **هیچ لایسنس یا فعال‌سازی نیاز ندارد**.
 
@@ -31,7 +31,7 @@
 
 ## English
 
-**MinuAI Pro** is a native 64-bit Windows desktop AI assistant built on `.NET 10`, `WebView2`, and a local `Kestrel` server (`127.0.0.1`), featuring a fully bilingual (**Persian RTL / English LTR**) interface.
+**MinuAI** is a native 64-bit Windows desktop AI assistant built on `.NET 10`, `WebView2`, and a local `Kestrel` server (`127.0.0.1`), featuring a fully bilingual (**Persian RTL / English LTR**) interface.
 
 This release is the **Free (Community) Edition** — **no license key or activation required**.
 
