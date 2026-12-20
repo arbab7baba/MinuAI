@@ -26,6 +26,21 @@ This repository ships the **Free (Community) Edition** — **no license key or a
 - **Tests:** **136 / 136 passing** (`MinuAI.Tests`)
 - **License:** [MIT](LICENSE)
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/chat-en.png" alt="MinuAI Pro Chat (English)" width="49%">
+  <img src="docs/screenshots/chat-fa.png" alt="MinuAI Pro Chat (Persian RTL)" width="49%">
+</p>
+<p align="center">
+  <img src="docs/screenshots/google-accounts.png" alt="Multi-Account Google OAuth Settings" width="49%">
+  <img src="docs/screenshots/cowork.png" alt="Cowork Workspace" width="49%">
+</p>
+<p align="center">
+  <img src="docs/screenshots/computer-use.png" alt="Computer Use" width="49%">
+  <img src="docs/screenshots/tools.png" alt="Built-in Tools" width="49%">
+</p>
+
 ## Highlights
 - **Multi-Account Google / Gmail Sign-In**: Real `OAuth 2.0 (Authorization Code + PKCE S256)` with `prompt=select_account`, supporting multiple connected accounts, instant switching, and account removal. Tokens and optional client secrets are encrypted locally on disk with **Windows DPAPI** (`google-accounts.json`).
 - **Native Performance (No Electron)**: Built with `.NET 10`, `WebView2`, and a local `Kestrel` server bound to `127.0.0.1`.
