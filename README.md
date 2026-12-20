@@ -29,6 +29,10 @@ This repository ships the **Free (Community) Edition** — **no license key or a
 ## Screenshots
 
 <p align="center">
+  <img src="docs/screenshots/login-en.png" alt="MinuAI Sign In (English)" width="49%">
+  <img src="docs/screenshots/login-fa.png" alt="MinuAI Sign In (Persian RTL)" width="49%">
+</p>
+<p align="center">
   <img src="docs/screenshots/chat-en.png" alt="MinuAI Chat (English)" width="49%">
   <img src="docs/screenshots/chat-fa.png" alt="MinuAI Chat (Persian RTL)" width="49%">
 </p>
